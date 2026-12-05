@@ -1,24 +1,73 @@
-# Welcome to my corner of GitHub 👋
+<h1 align="center">Welcome Home 👋</h1>
 
-I'm a mobile software engineer and indie game developer,
-building interactive experiences that bring people together.
+<p align="center">
+  <b>Mobile Software Engineer & Indie Game Developer</b>
+</p>
 
-## My Games
+<p align="center">
+  Building mobile products, real-time multiplayer games,
+  and meaningful interactive experiences.
+</p>
 
-### 🎮 Aura Party Games
-A real-time social gaming experience designed to bring
-people together through multiplayer party games.
+## My Projects
 
-[Explore Aura →](https://auragames.app/en/)
+<table>
+  <tr>
+    <td width="120" align="center">
+      <a href="https://auragames.app/en/">
+        <img src="https://play-lh.googleusercontent.com/3wRvwRF1MwNLgqDA6wVt7k9rndHL8zQXZFI9pURWw0rjDLBCl-GiMGM0QQYgMTC4Q3A1zo86J8kuSF_D3i6MDA=w240-h480" width="100" alt="Aura"/>
+      </a>
+    </td>
+    <td>
+      <h3>Aura Party Games</h3>
+      <p>
+        A social gaming platform that brings people together through
+        local and online multiplayer party games. Featuring live voice chat,
+        real-time language translation, and support for 12 languages.
+      </p>
+      <a href="https://auragames.app/en/">Website</a> ·
+      <a href="https://play.google.com/store/apps/details?id=com.auragames.aura">Google Play</a>
+    </td>
+  </tr>
 
-### 🤠 High Noon Duel
-A competitive Wild West dueling game where timing,
-reflexes, and precision determine the winner.
+  <tr>
+    <td width="120" align="center">
+      <a href="https://highnoonduel.app/">
+        <img src="https://highnoonduel.app/img/favicon-192.png?v=4698e967" width="100" alt="High Noon Duel"/>
+      </a>
+    </td>
+    <td>
+      <h3>High Noon Duel</h3>
+      <p>
+        A competitive, real-time Wild West dueling game that transforms
+        your smartphone into a motion-controlled six-shooter.
+        Challenge other players, customize your gunslinger,
+        form gangs, and compete on leaderboards.
+      </p>
+      <a href="https://highnoonduel.app/">Website</a>
+      <p><i>Coming soon to Google Play and the App Store.</i></p>
+    </td>
+  </tr>
 
-[Explore High Noon Duel →](https://highnoonduel.app/)
-
----
+  <tr>
+    <td width="120" align="center">
+      <a href="https://play.google.com/store/apps/details?id=com.easestack.snappet">
+        <img src="https://play-lh.googleusercontent.com/T43fVvKAY-dKqstFT-TfQCkifLlhqhvtugsnYmLvEOgs9nLwumHjGUd36SzZ5z6GtuzwLGjqk1Wpg2gD854urw=w240-h480" width="100" alt="SnapPet"/>
+      </a>
+    </td>
+    <td>
+      <h3>SnapPet — Cat & Dog Collector</h3>
+      <p>
+        A cozy real-world pet collection game that turns photos of cats
+        and dogs into unique collectible cards. Discover animals,
+        design personalized pet homes, create AI-powered pet artwork,
+        and compete on global leaderboards.
+      </p>
+      <a href="https://play.google.com/store/apps/details?id=com.easestack.snappet">Google Play</a>
+    </td>
+  </tr>
+</table>
 
 ## Get in Touch
 
-[Email](mailto:aytemurmertmelih@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aytemurmertmelih@gmail.com)
