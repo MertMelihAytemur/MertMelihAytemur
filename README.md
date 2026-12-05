@@ -66,6 +66,24 @@
       <a href="https://play.google.com/store/apps/details?id=com.easestack.snappet">Google Play</a>
     </td>
   </tr>
+  <tr>
+    <td width="120" align="center">
+      <a href="https://github.com/MertMelihAytemur/NearBy-public">
+        <img src="https://lh3.googleusercontent.com/0HISZLqzNgBFgSZYTX9VCQIIdI4139SoykfJrLiFgnanEdnlDXTG-5DEhf3UGC6tkRj4Phv6k3QyGhVV-Yy1DA" width="100" alt="NearBy"/>
+      </a>
+    </td>
+    <td>
+      <h3>NearBy</h3>
+      <p>
+        An AI-powered place discovery and travel planning app. Chat with an
+        assistant that streams back grounded place picks, hotels, events and
+        day-by-day trip plans, every recommendation backed by a real source.
+        Built with Kotlin, Jetpack Compose and a Ktor backend.
+      </p>
+      <a href="https://github.com/MertMelihAytemur/NearBy-public">Source Code</a>
+      <p><i>No longer available on Google Play.</i></p>
+    </td>
+  </tr>
 </table>
 
 ## Get in Touch
